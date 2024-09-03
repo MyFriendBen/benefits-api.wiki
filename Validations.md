@@ -31,7 +31,7 @@ To create a validations follow these steps:
 1. Click "More Info" on the program that you want to validate.
 1. If the value is correct, click the "Create Validation" button.
 
-__The screen must be marked as a test to create a validation_
+_The screen must be marked as a test to create a validation_
 
 ### Remove a validation
 
