@@ -99,6 +99,6 @@ Notes:
 
 ## Brief technical overview
 
-- All validation logic is in the [validations](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/validations) app.
-- Validations are stored using the model in [validation/models](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/validations/models.py)
+- All validation logic is in the [validations](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/validations) app
+- Validations are stored using the model in [validation/models.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/validations/models.py)
 - The code for the scripts is located in [validations/management/commands](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/validations/management/commands)
