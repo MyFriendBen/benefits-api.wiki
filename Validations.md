@@ -101,10 +101,4 @@ Notes:
 
 - All validation logic is in the [validations](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/validations) app.
 - Validations are stored using the model in [validation/models](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/validations/models.py)
-- The following endpoints are available:
-  - `GET api/validations/`: list all validations
-    - `?program_name=[program_name]`: will optionally list validations for a specific program
-  - `POST api/validations/`: create a new validation
-  - `GET api/validations/[id]`: get a specific validation
-  - `DELETE api/validations/[id]`: delete a specific validation
 - The code for the scripts is located in [validations/management/commands](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/validations/management/commands)
