@@ -126,8 +126,8 @@ MFB has a [repo](https://github.com/Gary-Community-Ventures/mfb-translations) th
 
 ## Brief Technical overview
 
-- MFB uses [django-parler](https://django-parler.readthedocs.io/en/stable/) under the hood
 - Translation logic can be found in the [translations](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/translations) app
+- Translations use [django-parler](https://django-parler.readthedocs.io/en/stable/) under the hood
 - [translations/models.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/translations/models.py) has some useful methods when programmatically creating, updating, or retrieving translations
 - Admin frontend code is in [translations/templates](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/translations/templates) and [translations/static](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/translations/static)
 - Admin backend code is in [translations/views.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/translations/views.py)
