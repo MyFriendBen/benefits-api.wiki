@@ -118,7 +118,7 @@ Of course you would want to run these commands in different environments. Here i
 
 `python manage.py bulk_import < dump.json`
 
-MFB has a [repo](https://github.com/Gary-Community-Ventures/mfb-translations) that contains a history of translations. This means that you **do not** have to export the translations yourself most of the time. Instead you can pull the latest changes from [mfb-translations](https://github.com/Gary-Community-Ventures/mfb-translations) and use the file with the most recent date (or whatever date you want) to import the translations. i.e. `python mange.py bulk_import < ../mfb-translations/translations/[mm_dd_yyyy].json`
+MFB has a [repo](https://github.com/Gary-Community-Ventures/mfb-translations) that contains a history of translations. This means that you **do not** have to export the translations yourself most of the time. Instead you can pull the latest changes from [mfb-translations](https://github.com/Gary-Community-Ventures/mfb-translations) and use the file with the most recent date (or whatever date you want) to import the translations. i.e. `python mange.py bulk_import < ../mfb-translations/translations/[yyyy_mm_dd].json`
 
 ## Brief Technical overview
 
