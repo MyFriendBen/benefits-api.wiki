@@ -6,8 +6,6 @@ MFB is translated into over 10 languages. In order to speed up development Googl
 
 The translations admin is where text can be created, updated, and translated. Additionally, this is where translations for programs is managed. To access the translations admin go to Django admin, and select the "Translations API" from the sidebar.
 
-_Never use "Translations" on the sidebar (it does not provide automatic translation features)_
-
 ![image](https://github.com/user-attachments/assets/45c02223-89b7-4015-bbc4-66e53d62bb62)
 
 ### Creating a translation
@@ -29,8 +27,6 @@ On the "Translations" page there are 2 ways of finding a specific translation.
 ### Updating a translation
 
 Once you have found the translation that you would like to edit, you can edit it by clicking "Go to" and then clicking "Edit"
-
-_Never click "Edit in Main Admin" because it does not provide the translation features_
 
 ![image](https://github.com/user-attachments/assets/bbe225a5-7493-4af2-8760-917724a06766)
 
