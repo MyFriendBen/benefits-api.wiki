@@ -120,7 +120,7 @@ Of course you would want to run these commands in different environments. Here i
 
 MFB has a [repo](https://github.com/Gary-Community-Ventures/mfb-translations) that contains a history of translations. This means that you **do not** have to export the translations yourself most of the time. Instead you can pull the latest changes from [mfb-translations](https://github.com/Gary-Community-Ventures/mfb-translations) and use the file with the most recent date (or whatever date you want) to import the translations. i.e. `python mange.py bulk_import < ../mfb-translations/translations/[yyyy_mm_dd].json`
 
-## Brief Technical overview
+## Brief technical overview
 
 - Translation logic can be found in the [translations](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/translations) app
 - Translations use [django-parler](https://django-parler.readthedocs.io/en/stable/) under the hood
