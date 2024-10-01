@@ -25,7 +25,7 @@ The Admin allows non developers to edit program information without the help of 
 
 5. Add all of the text for the program by clicking the links, and replacing the placeholder text with the desired text.
     - [Translation documentation](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Translations#updating-a-translation)
-    - Documentation for each field can be found in the [Translation admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Translations#translation-admin) section.
+    - Documentation for each field can be found in the [Translation admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Programs#translation-admin-1) section.
 
 
 6. Click "Edit in Main Admin"
@@ -33,7 +33,7 @@ The Admin allows non developers to edit program information without the help of 
 ![image](https://github.com/user-attachments/assets/d2b5bc36-fd99-40d3-b79d-436b9a9e00bf)
 
 7. Update the fields
-    - Documentation for each field can be found in the [Main Admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Translations#main-admin) section.
+    - Documentation for each field can be found in the [Main Admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Programs#main-admin-1) section.
 
 ### Updating a program
 
