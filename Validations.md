@@ -86,7 +86,7 @@ To use the Google Sheets integration:
 
 ### Pull validations form another environment
 
-You may want to get the validations from the production environment on your development environment this can be done with `python manage.py pull_validations -d [domain_of_environment]`
+You may want to get the validations from the production environment on your development environment this can be done with `python manage.py pull_validations [domain_of_environment]`
 
 The `domain_of_environment` is the same domain of the Django admin in the environment that you want to pull from (remove the trailing slash).
 
