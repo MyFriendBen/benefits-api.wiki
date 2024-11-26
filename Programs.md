@@ -134,5 +134,5 @@ The following methods and attributes can be overridden:
 - Program calculators are in the state (and federal) folders in [/programs/programs](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/programs/programs).
 - The `ProgramCalculator` base class is located in [/programs/programs/calc.py](https://github.com/Gary-Community-Ventures/benefits-api/tree/main/programs/programs/calc.py).
 - The calculators are run in [/programs/models.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/models.py) in the [`eligibility`](https://github.com/Gary-Community-Ventures/benefits-api/blob/962d9773ce171dda199b20f9016cd77ad75bbf05/programs/models.py#L317) method on the `Program` model.
-- `Program` is used in [`eligibility_results`](https://github.com/Gary-Community-Ventures/benefits-api/blob/962d9773ce171dda199b20f9016cd77ad75bbf05/screener/views.py#L176) to return the API response for the results screen.
+- `Program` is used in [`eligibility_results`](https://github.com/Gary-Community-Ventures/benefits-api/blob/962d9773ce171dda199b20f9016cd77ad75bbf05/screener/views.py#L176) to return the API response for the results page.
 - How programs are imported/exported is controlled by the `ProgramDataController` class in [/programs/models.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/models.py).
