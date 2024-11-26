@@ -74,7 +74,7 @@ The following translated text can be edited in the translation admin:
 - Value type: _Deprecated_
 - Estimated delivery time: _Deprecated_
 - Estimated application time: The estimated amount of time it would take for the user to apply
-- Website description: The description on the [page](https://screener.myfriendben.org/current-benefits) that lists all of the MFB benefits
+- Website description: The description on the [page](https://screener.myfriendben.org/co/current-benefits) that lists all of the MFB benefits
 - Estimated value: If this value is not empty, then the program value will be set to this value. Can be text
 
 #### Main admin
