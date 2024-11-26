@@ -74,13 +74,13 @@ The following translated text can be edited in the translation admin:
 - Value type: _Deprecated_
 - Estimated delivery time: _Deprecated_
 - Estimated application time: The estimated amount of time it would take for the user to apply
-- Category: The category that this benefit is in. If it is the same as another program, then those programs will be grouped together
 - Website description: The description on the [page](https://screener.myfriendben.org/current-benefits) that lists all of the MFB benefits
 - Estimated value: If this value is not empty, then the program value will be set to this value. Can be text
 
 #### Main admin
 The following things can be edited in the main admin:
 
+- White label: The white label to show this program in
 - Name abbreviated: The rules to use
 - External name: Syncs programs across environments
 - Legal status required: The citizenship statuses that are eligible for this program
@@ -88,6 +88,7 @@ The following things can be edited in the main admin:
 - Active: Only active programs are showed to the user
 - Low confidence: Display a flag to the user that reads "Low Confidence"
 - Fpl: The year that the program should be calculated for. For the custom calculators, this is used for choosing what FPL year to use. For the Policy Engine calculators, this is used to determine which period to use.
+- Category: The category that the program is in
 
 ### Other program related features
 
