@@ -20,14 +20,14 @@ The Admin allows non developers to edit urgent need information (like name and d
 
 5. Add all of the text for the urgent need by clicking the links, and replacing the placeholder text with the desired text.
     - [Translation documentation](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Translations#updating-a-translation)
-    - Documentation for each field can be found in the [Translation admin](TODO) section. // TODO Update translation admin link
+    - Documentation for each field can be found in the [Translation admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Urgent-Needs#translation-admin-1) section.
 
 6. Click "Edit in Main Admin"
 
 ![image](https://github.com/user-attachments/assets/db195fb7-6881-4461-83e7-dd7d0812f9fc)
 
 7. Update the fields
-    - Documentation for each field can be found in the [Main Admin](TODO) section. // TODO Update main admin link
+    - Documentation for each field can be found in the [Main Admin](https://github.com/Gary-Community-Ventures/benefits-api/wiki/Urgent-Needs#main-admin-1) section.
 
 ### Updating an urgent need
 
