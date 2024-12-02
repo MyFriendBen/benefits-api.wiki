@@ -100,7 +100,7 @@ The following can be added to a program.
 
 ## Development
 
-Base classes are provided for both writing custom rules, and fetching rules from Policy Engine.
+Base classes are provided for both writing custom rules, and using rules from Policy Engine.
 
 ### Custom rules
 
@@ -127,7 +127,71 @@ The following methods and attributes can be overridden:
 
 ### Policy Engine rules
 
-**TODO**
+[Policy Engine](https://policyengine.org/us) is the open source rules engine and API that MFB uses for some of it's benefits.
+
+#### How Policy Engine works
+
+Policy Engine is a fork of [OpenFisca](https://openfisca.org/en/), so the best documentation for Policy Engine is the [OpenFisca documentation](https://openfisca.org/doc/), but here is a way too brief overview of how it works:
+
+- [Variables](https://openfisca.org/doc/key-concepts/variables.html): Calculations are broken down into nodes (or variables) that depend on 0 or more other variables to calculate it's value. For example, `snap_net_income` subtracts the `snap_deductions` variable from the `snap_gross_income` variable. Variables can be overridden to set leaf variables (variables that don't depend on other variables; e.g. `age`), override a calculation (this can be useful if there is a bug that needs to be fixed urgently), or to use custom rules.
+- [Periods](https://openfisca.org/doc/key-concepts/periods_instants.html): Benefits change every year, and periods are the way to select which year (or month in some cases) to calculate a variable for.
+- [Entities](https://openfisca.org/doc/key-concepts/person_entities_role.html): Entities control who is included in a variable. For example, some benefits (like WIC) are calculated for each member of the household individually, while other benefits (like SNAP) are calculated for the household as a whole.
+- [Parameters](https://openfisca.org/doc/key-concepts/parameters.html): Instead of hard coding numbers into variables (like income limit), parameters are used so that changes over time can be tracked.
+
+**Issues and pull requests can be filed in the [policyengine-us](https://github.com/PolicyEngine/policyengine-us) GitHub repo for bugs/benefit updates in Policy Engine**
+
+#### Integrating with Policy Engine
+
+Two base classes are provided to interact with the Policy Engine API.
+
+The `PolicyEngineScreenInput`, in [/programs/programs/policyengine/calculators/dependencies/base.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/programs/policyengine/calculators/dependencies/base.py), base class is used to transform the screen data into a variable in Policy Engine. There are 4 classes to inherit from depending on what entity the variable is in:
+
+- `Household`
+- `TaxUnit`
+- `SpmUnit`
+- `Member`
+
+The following methods and attributes can be overridden:
+
+- `value` (method): Transforms the screen data into the Policy Engine variable.
+    - By default, `value` returns `None`. Which means that Policy Engine will calculate the variable and return the result (used for output variables)
+    - `value` can also return a static value.
+- `field` (attribute): The name of the variable whose value is set.
+- `dependencies` (attribute): A list of fields needed so that the program does not through an error when run. If the screen is missing one of these fields, then the program will be skipped. Syntax:
+    - `Screen` and `HouseholdMember` fields: `{field}`
+    - `IncomeStream` fields: `income_{field}`
+    - `Expense` fields: `expense_{field}`
+
+The `PolicyEngineCalulator`, in [/programs/programs/policyengine/calculators/base.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/programs/policyengine/calculators/base.py), base class is used to transform the Policy Engine API response into the program eligibility. There are 3 classes to inherit from depending on what entity the the benefit is in:
+
+- `PolicyEngineSpmCalulator`
+- `PolicyEngineTaxUnitCalulator`
+- `PolicyEngineMembersCalculator`
+
+The following methods and attributes can be overridden:
+
+- `household_value` (method): The value of the benefit for the whole household.
+    - Used in classes inherited from `PolicyEngineSpmCalulator` and `PolicyEngineTaxUnitCalulator`.
+    - If the value is greater than 0, then the benefit is eligible.
+    - Use `self.sim.value` to access the variables from the Policy Engine API.
+- `member_value` (method): The value of the benefit for each member.
+    - Used in classes inherited from `PolicyEngineMembersCalculator`.
+    - If the value is greater than 0, then the benefit is eligible.
+    - Use `self.sim.value` to access the variables from the Policy Engine API (pass in the `member.id` as the second parameter).
+- `pe_inputs` (attribute): A list of dependency classes inherited from `PolicyEngineScreenInput` that represents all of the variables needed to calculate the value.
+- `pe_outputs` (attribute): A list of dependency classes inherited from `PolicyEngineScreenInput` that represents the variables that Policy Engine needs to calculate.
+    - The output dependencies should all have a value of `None`.
+- `pe_name` (attribute): The name of the variable that will be used as the value if no `household_value` or `member_value` is provided.
+
+**The `POLICY_ENGINE_CLIENT_ID` and `POLICY_ENGINE_CLIENT_SECRET` environment variables need to be set in order to use the Policy Engine API.**
+
+#### Debugging
+
+Printing variables to the console can be a useful tool for debugging. The following techniques can be used to print the variables:
+
+To print the value of a specific dependency, add `print(self.sim.value(self.pe_category, self.pe_sub_category, "[variable_name]", self.pe_period)` to the `household_value` method, or add `print(self.sim.value(self.pe_category, str(member.id), "[variable_name]", self.pe_period)` to the `member_value` method. Replace `[varibale_name]` with the name of the variable to print.
+
+To print all of the variables, add `print(self.data)` to the end of the `__init__` method in `PrivateApiSim` in [/programs/programs/policyengine/engines.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/programs/policyengine/engines.py). Additionally, more variables can be logged by adding `"[variable_name]": {"[period]": None}` to the `raw_input` in the `pe_input` function in [/programs/programs/policyengine/policy_engine.py](https://github.com/Gary-Community-Ventures/benefits-api/blob/main/programs/programs/policyengine/policy_engine.py). Replace `[variable_name]` with the name of the variable, and `[period]` with the period to compute the variable for.
 
 ## Brief technical overview
 
