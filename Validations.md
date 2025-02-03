@@ -1,6 +1,6 @@
 # Validations
 
-Validations are how MFB detects changes to a program. When testing a program, if a program is displaying the correct eligibility and value, the admin can mark that program as a validation. If the value of that program changes in the future, than you would be notified about it when you run the `validate` command.
+Validations are how MFB detects changes to a program. When testing a program, if a program is displaying the correct eligibility and value, the admin can mark that program as a validation. If the value of that program changes in the future, then you would be notified about it when you run the `validate` command.
 
 ## Admin
 
