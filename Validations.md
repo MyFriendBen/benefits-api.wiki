@@ -90,7 +90,7 @@ You may want to get the validations from the production environment on your deve
 
 The `domain_of_environment` is the same domain of the Django admin in the environment that you want to pull from (remove the trailing slash).
 
-You will be prompted for a `API Key:`. The API key can be any token that has access to the screen endpoint in the environment you are pulling from.
+You will be prompted for a `API Key:` if the `DEV_API_KEY` field is not set in your `.env` file. The API key can be any token that has access to the screen endpoint in the environment you are pulling from.
 
 Notes:
 - Screens will be updated when a screen is pulled that already exists.
