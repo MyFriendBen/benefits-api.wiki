@@ -30,6 +30,7 @@ The `add_config` command updates or creates configuration data for one or more w
 
 - `[white_label ...]`: Specify one or more white labels to update (e.g., co, nc).
 
+<br>
 
 ## pull_screen
 
@@ -60,7 +61,7 @@ Use this flag when pulling from a different environment without changing the `DE
 ### Example with Flag: 
 `python manage.py pull_screen https://example.com 12341234-1234-1234-1234-123412341234 --no-bypass`
 
-
+<br>
 
 ## transfer
 
