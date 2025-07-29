@@ -15,6 +15,7 @@ The following are instructions on how to set up the development environment.
 1. Run: `python -m venv venv`
 1. Activate the virtual environment. It differs by operating system, so instructions are: https://python.land/virtual-environments/virtualenv
 1. Run: `pip install -r requirements.txt`
+    1. You may have to set up your database first (see steps below) in order for all of the dependencies to install successfully
 
 ### Set Up Database
 
@@ -26,7 +27,7 @@ The following are instructions on how to set up the development environment.
 ### Environment Variables
 
 1. Create a `.env` file
-1. Add the following environment variables:
+1. Add the following environment variables (see: "Backend ENV Vars" in our 1Password Engineering vault)
    - `SECRET_KEY`: A random string that is used for hashing
    - `DB_NAME`: The name that you gave the database
    - `DB_USER`: The name of the user that has access to the database
@@ -72,26 +73,4 @@ The following are instructions on how to set up the development environment.
 
 ## Frontend
 
-### Clone
-
-1. Run: `cd ..`
-1. Run: `git clone https://github.com/Gary-Community-Ventures/benefits-calculator.git`
-1. `cd` into the cloned repo
-
-### Dependencies
-
-1. Run: `npm i`
-
-### Environment Variables
-
-1. Create a `.env` file
-1. Add the following environment variables:
-   - `REACT_APP_API_KEY`: The backend API key. Make this the API key that I told you to copy earlier. It should be the API key looking text at http://localhost:8000/admin/authtoken/tokenproxy/
-   - `REACT_APP_DOMAIN_URL`: The domain of the backend. Should be `http://localhost:8000` (no trailing slash)
-   - `REACT_APP_GOOGLE_ANALYTICS_ID` [OPTIONAL]: The Google Analytics id if you want Google Analytics
-   - `REACT_APP_MUI_LICENSE_KEY` [SUPER OPTIONAL]: The React MUI key for the pro version of React MUI. I don't think that we use any of the pro version components anymore so I don't think that you need it
-
-### URL
-
-1. Go to http://localhost:3000/step-1
-1. Add something awesome 🚀 
+See benefits-calculator [README](https://github.com/Gary-Community-Ventures/benefits-calculator?tab=readme-ov-file#set-up-benefits-calculator-front-end-part)
