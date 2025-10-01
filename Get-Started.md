@@ -20,7 +20,8 @@ The following are instructions on how to set up the development environment.
 ### Set Up Database
 
 1. Download PostgreSQL: https://www.postgresql.org/download/
-1. Login to pgadmin
+1. Download the GUI tool pgAdmin and create an account / log in
+1. Create a New Server (with Host 'localhost')
 1. Create a new user and password: https://www.guru99.com/postgresql-create-alter-add-user.html
 1. Create a database and give the user permissions.
 
@@ -57,7 +58,7 @@ The following are instructions on how to set up the development environment.
 1. Go to http://localhost:8000/admin/authtoken/tokenproxy/
 1. Click the `+` in the top right
 1. Select the user that you just created
-1. Copy the API key for later
+1. Copy the API key for later use as the `REACT_APP_API_KEY` in the Frontend benefits-calculate .env file
 1. Go to http://localhost:8000/admin/screener/whitelabel/
 1. Click on the `+`
 1. Add a white label with the name `Default` and the code `_default`
