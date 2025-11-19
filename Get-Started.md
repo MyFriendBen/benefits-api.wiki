@@ -47,6 +47,7 @@ The following are instructions on how to set up the development environment.
    - `TWILIO_PHONE_NUMBER` [OPTIONAL]: The Twilio phone number if you want to send texts
    - `HUBSPOT` [OPTIONAL]: The HubSpot token if you want to send contacts to HubSpot
    - `BREVO_API_KEY` [OPTIONAL]: The Brevo token if you want to send contacts to Brevo
+   - `REDIS_URL`: set this equal to `redis://127.0.0.1:6379/1` for testing the Redis cache locally
 
 ### Run Some Commands
 
