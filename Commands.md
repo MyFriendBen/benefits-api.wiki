@@ -115,7 +115,7 @@ The `transfer` command copies programs and their translations from one white lab
 
 * With custom threshold (6th grade level)
 
-   `python manage.py check_readability --language en --whitelabel co --threshold 6`
+`python manage.py check_readability --language en --whitelabel co --threshold 6`
 
 * Show detailed scores for each translation
 
