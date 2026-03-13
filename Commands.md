@@ -99,7 +99,7 @@ The `transfer` command copies programs and their translations from one white lab
 - The programs in the source and target white labels share the same abbreviated names.
 
 
-## Readability Check Commands:
+## Readability Check:
 
 * Check all English translations
 
