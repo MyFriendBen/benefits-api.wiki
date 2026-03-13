@@ -97,3 +97,35 @@ The `transfer` command copies programs and their translations from one white lab
 
 - This command ensures that all associated translations for the programs are included in the transfer.
 - The programs in the source and target white labels share the same abbreviated names.
+
+
+## Readability Check Commands:
+
+* Check all English translations
+
+`python manage.py check_readability --language en-us`
+
+* Check English for specific white-label (Colorado)
+
+`python manage.py check_readability --language en --whitelabel co`
+
+* Check Spanish translations
+
+`python manage.py check_readability --language es --whitelabel co`
+
+* With custom threshold (6th grade level)
+
+`python manage.py check_readability --language en --whitelabel co --threshold 6`
+
+* Show detailed scores for each translation
+
+`python manage.py check_readability --language en --whitelabel co --detailed`
+
+* CI/CD mode - exit with error code if failures found
+
+`python manage.py check_readability --language en --whitelabel co --fail-on-error`
+
+* Also show passing translations
+
+`python manage.py check_readability --language en --whitelabel co --show-passing`
+
