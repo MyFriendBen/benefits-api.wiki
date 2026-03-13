@@ -101,6 +101,11 @@ The `transfer` command copies programs and their translations from one white lab
 
 ## Readability Check:
 
+We use a readability check tool to ensure translation content is accessible to users with varying reading levels. The tool analyzes text using industry-standard metrics:
+
+- **English**: Flesch-Kincaid Grade Level (target: 8th grade or below)
+- **Spanish**: Fernández-Huerta score (target: 60+ for good readability)
+
 * Check all English translations
 
 `python manage.py check_readability --language en-us`
