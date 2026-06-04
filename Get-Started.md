@@ -7,10 +7,14 @@ The following are instructions on how to set up the development environment.
 ### Clone
 
 1. `cd` into the directory that you want to have the project in
-1. Run: `git clone https://github.com/Gary-Community-Ventures/benefits-api.git`
+1. Run: `git clone https://github.com/MyFriendBen/benefits-api.git`
 1. `cd` into the cloned repo
 
 ### Install Dependencies
+
+- Make sure you have python installed before you begin
+- The version 3.10.11 has been working for me with the full setup process
+- Recommend to use `pyenv` for easy version management: https://github.com/pyenv/pyenv
 
 1. Run: `python -m venv venv`
 1. Activate the virtual environment. It differs by operating system, so instructions are: https://python.land/virtual-environments/virtualenv
@@ -25,9 +29,15 @@ The following are instructions on how to set up the development environment.
 1. Create a new user and password: https://www.guru99.com/postgresql-create-alter-add-user.html
 1. Create a database and give the user permissions.
 
+### Heroku CLI
+
+1. `brew install heroku/brew/heroku`
+1. `heroku login`
+1. You should be all set to run migrations in staging
+
 ### Environment Variables
 
-1. Create a `.env` file
+1. Create a `.env` file in the `benefits-api` directory
 1. Add the following environment variables (see: "Backend ENV Vars" in our 1Password Engineering vault)
    - `SECRET_KEY`: A random string that is used for hashing
    - `DB_NAME`: The name that you gave the database
@@ -49,6 +59,8 @@ The following are instructions on how to set up the development environment.
    - `BREVO_API_KEY` [OPTIONAL]: The Brevo token if you want to send contacts to Brevo
    - `REDIS_URL`: set this equal to `redis://127.0.0.1:6379/1` for testing the Redis cache locally
 
+Note: You will need to get some of these values from a dev. They should be able to share certain values (such as the `GOOGLE_APPLICATION_CREDENTIALS`) with you via 1password.
+
 ### Run Some Commands
 
 1. Run: `python manage.py migrate`
@@ -67,7 +79,7 @@ The following are instructions on how to set up the development environment.
 
 ### More Commands
 
-1. Go to https://github.com/Gary-Community-Ventures/mfb-translations/tree/main/translations
+1. Go to https://github.com/MyFriendBen/mfb-translations/tree/main/translations
 1. Download the most recent json file, or clone the repo
 1. Run: `python manage.py bulk_import < path/to/the/file/that/you/just/downloaded.json`
 1. If the above command throws an error than run it again. IDK why, but it worked for me the second time
