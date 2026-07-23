@@ -13,10 +13,10 @@ The following are instructions on how to set up the development environment.
 ### Install Dependencies
 
 - Make sure you have python installed before you begin
-- The version 3.10.11 has been working for me with the full setup process
+- The version 3.12 has been working for me with the full setup process
 - Recommend to use `pyenv` for easy version management: https://github.com/pyenv/pyenv
 
-1. Run: `python -m venv venv`
+1. Run: `python -m venv venv` or if using pyenv, determine the global python version set using `pyenv which python` then use that path to run `{path} -m venv venv`
 1. Activate the virtual environment. It differs by operating system, so instructions are: https://python.land/virtual-environments/virtualenv
 1. Run: `pip install -r requirements.txt`
     1. You may have to set up your database first (see steps below) in order for all of the dependencies to install successfully
