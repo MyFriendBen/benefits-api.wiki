@@ -1,6 +1,6 @@
 # Get Started
 
-The following are instructions on how to set up the development environment.
+The following are instructions on how to set up your development environment.
 
 ## Backend
 
@@ -25,9 +25,9 @@ The following are instructions on how to set up the development environment.
 
 1. Download PostgreSQL: https://www.postgresql.org/download/
 1. Download the GUI tool pgAdmin and create an account / log in
-1. Create a New Server (with Host 'localhost')
+1. Create a new server (with Host 'localhost')
 1. Create a new user and password: https://www.guru99.com/postgresql-create-alter-add-user.html
-1. Create a database and give the user permissions.
+1. Create a database named `benefits_db` and give the user permissions.
 
 ### Heroku CLI
 
@@ -49,7 +49,7 @@ The following are instructions on how to set up the development environment.
    - `FRONTEND_DOMAIN`: The domain of the frontend that the API is serving (probably http://localhost:3000 while developing)
    - `POLICY_ENGINE_CLIENT_ID`: The client ID for the Policy Engine API
    - `POLICY_ENGINE_CLIENT_SECRET`: The Policy Engine API token
-   - `HUD API Token`: Token for the AMI income limit API (Visit https://www.huduser.gov/hudapi/public/register, Sign up for an account, Select "Income Limits" Dataset, Log in and click "Create New Token", Copy your token here)
+   - `HUD_API_TOKEN`: Token for the AMI income limit API (Visit https://www.huduser.gov/hudapi/public/register, Sign up for an account, Select "Income Limits" Dataset, Log in and click "Create New Token", Copy your token here)
    - `SENDGRID` [OPTIONAL]: A SendGrid API key if you want to send emails
    - `EMAIL_FROM` [OPTIONAL]: The email you want to send emails from
    - `TWILIO_SID` [OPTIONAL]: The Twilio SID if you want to send texts
@@ -67,12 +67,15 @@ Note: You will need to get some of these values from a dev. They should be able 
 1. Run: `python manage.py createsuperuser` and create an admin account.
 1. Run: `python manage.py runserver`
 
-### Some Admin Stuff
+### Admin Portal Setup
 
+**Add a new auth token for your user**
 1. Go to http://localhost:8000/admin/authtoken/tokenproxy/
 1. Click the `+` in the top right
 1. Select the user that you just created
-1. Copy the API key for later use as the `REACT_APP_API_KEY` in the Frontend benefits-calculate .env file
+1. Copy the API key for later use as the `REACT_APP_API_KEY` in the Frontend `benefits-calculator` .env file
+
+**Add a new placeholder white label**
 1. Go to http://localhost:8000/admin/screener/whitelabel/
 1. Click on the `+`
 1. Add a white label with the name `Default` and the code `_default`
@@ -88,4 +91,4 @@ Note: You will need to get some of these values from a dev. They should be able 
 
 ## Frontend
 
-See benefits-calculator [README](https://github.com/Gary-Community-Ventures/benefits-calculator?tab=readme-ov-file#set-up-benefits-calculator-front-end-part)
+See `benefits-calculator` [README](https://github.com/MyFriendBen/benefits-calculator#set-up-benefits-calculator-front-end-part).
