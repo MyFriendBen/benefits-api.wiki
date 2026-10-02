@@ -49,7 +49,7 @@ The following are instructions on how to set up your development environment.
    - `FRONTEND_DOMAIN`: The domain of the frontend that the API is serving (probably http://localhost:3000 while developing)
    - `POLICY_ENGINE_CLIENT_ID`: The client ID for the Policy Engine API
    - `POLICY_ENGINE_CLIENT_SECRET`: The Policy Engine API token
-   - `HUD_API_TOKEN`: Token for the AMI income limit API (Visit https://www.huduser.gov/hudapi/public/register, Sign up for an account, Select "Income Limits" Dataset, Log in and click "Create New Token", Copy your token here)
+   - `HUD_API_TOKEN`: Token for the AMI income limit API (Visit https://www.huduser.gov/hudapi/public/register, Sign up for an account, Select "Income Limits" and "Fair Market Rent" Datasets, Log in and click "Create New Token", Copy your token here)
    - `SENDGRID` [OPTIONAL]: A SendGrid API key if you want to send emails
    - `EMAIL_FROM` [OPTIONAL]: The email you want to send emails from
    - `TWILIO_SID` [OPTIONAL]: The Twilio SID if you want to send texts
