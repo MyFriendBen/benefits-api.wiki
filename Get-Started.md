@@ -16,9 +16,9 @@ The following are instructions on how to set up your development environment.
 - The version 3.12 has been working for me with the full setup process
 - Recommend to use `pyenv` for easy version management: https://github.com/pyenv/pyenv
 
-1. Run: `python -m venv venv` or if using pyenv, determine the global python version set using `pyenv which python` then use that path to run `{path} -m venv venv`
+1. Run: `python -m venv venv` or if using pyenv, determine the global python version set using `pyenv which python` then use that path to run `{path} -m venv venv`. Keep the name `venv/` at the repo root; `make setup` and the pre-commit hook look for it there.
 1. Activate the virtual environment. It differs by operating system, so instructions are: https://python.land/virtual-environments/virtualenv
-1. Run: `pip install -r requirements.txt`
+1. Run: `make setup`. This installs `requirements-dev.txt` (the app's dependencies plus black and pre-commit) and turns on a pre-commit hook that runs black on staged Python files. To skip the hook, run `pip install -r requirements-dev.txt` instead. See "Pre-commit hook" in the [README](https://github.com/MyFriendBen/benefits-api#pre-commit-hook).
     1. You may have to set up your database first (see steps below) in order for all of the dependencies to install successfully
 
 ### Set Up Database
@@ -55,9 +55,14 @@ The following are instructions on how to set up your development environment.
    - `TWILIO_SID` [OPTIONAL]: The Twilio SID if you want to send texts
    - `TWILIO_TOKEN` [OPTIONAL]: The Twilio token if you want to send texts
    - `TWILIO_PHONE_NUMBER` [OPTIONAL]: The Twilio phone number if you want to send texts
-   - `HUBSPOT` [OPTIONAL]: The HubSpot token if you want to send contacts to HubSpot
+   - `HUBSPOT_CENTRAL` [OPTIONAL]: The HubSpot token if you want to send contacts to HubSpot
    - `BREVO_API_KEY` [OPTIONAL]: The Brevo token if you want to send contacts to Brevo
-   - `REDIS_URL`: set this equal to `redis://127.0.0.1:6379/1` for testing the Redis cache locally
+   - `REDIS_URL` [OPTIONAL]: set this equal to `redis://127.0.0.1:6379/1` for testing the Redis cache locally. Without it, the API uses an in-memory cache
+   - `REWIRING_AMERICA_API_KEY`
+   - `GOOGLE_MAPS_API_KEY`
+   - `DEV_API_KEY`
+   - `AI_SERVICE_URL`
+   - `AI_SERVICE_TOKEN`
 
 Note: You will need to get some of these values from a dev. They should be able to share certain values (such as the `GOOGLE_APPLICATION_CREDENTIALS`) with you via 1password.
 
