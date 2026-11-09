@@ -77,13 +77,14 @@ Note: You will need to get some of these values from a dev. They should be able 
 **Add a new auth token for your user**
 1. Go to http://localhost:8000/admin/authtoken/tokenproxy/
 1. Click the `+` in the top right
-1. Select the user that you just created
-1. Copy the API key for later use as the `REACT_APP_API_KEY` in the Frontend `benefits-calculator` .env file
+1. Select the user that you just created > Save
+1. Copy the API key for later use as the `REACT_APP_API_KEY` in the frontend `benefits-calculator` .env file
 
 **Add a new placeholder white label**
 1. Go to http://localhost:8000/admin/screener/whitelabel/
 1. Click on the `+`
 1. Add a white label with the name `Default` and the code `_default`
+1. Hit Save
 
 ### More Commands
 
